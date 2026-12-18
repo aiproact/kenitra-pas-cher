@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kenitra pas cher – les bons plans de Kenitra</title>
+<meta name="description" content="Kenitra pas cher : annonces, produits, services et bons plans de Kenitra et ses environs. Contactez les vendeurs sur WhatsApp.">
+<meta property="og:title" content="Kenitra pas cher">
+<meta property="og:description" content="Les bons plans de Kenitra, en un clic.">
+<meta property="og:image" content="assets/images/cover.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f6b3a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kenitra pas cher">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/accueil"><img src="assets/icons/logo-nav.png" alt="" width="34" height="34"><b>Kenitra <i>pas cher</i></b></a>
+  <button class="icon-btn" id="btnSearch" aria-label="Rechercher">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+</header>
+
+<main id="app"></main>
+
+<button class="fab" id="sellFab" type="button">＋ Je veux vendre</button>
+
+<nav class="tabs" id="tabs" aria-label="Navigation">
+  <a href="#/accueil" data-t="accueil"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Accueil</span></a>
+  <a href="#/selection" data-t="selection"><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span>Sélection</span></a>
+  <a href="#/categories" data-t="categories"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span>Catégories</span></a>
+  <a href="#/explorer" data-t="explorer"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Explorer</span></a>
+  <a href="#/alertes" data-t="alertes"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 1 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span>Alertes</span></a>
+</nav>
+
+<div class="modal" id="mArticle" hidden><div class="panel" id="pArticle"></div></div>
+<div class="modal" id="mSell" hidden><div class="panel full" id="pSell"></div></div>
+<div class="modal center" id="mPromo" hidden><div class="panel pop" id="pPromo"></div></div>
+<div class="modal center" id="mInfo" hidden><div class="panel pop" id="pInfo"></div></div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="js/config.js"></script>
+<script src="js/sheets.js"></script>
+<script src="js/app.js"></script>
+<script src="js/sell.js"></script>
+<script src="js/pwa.js"></script>
+</body>
+</html>
